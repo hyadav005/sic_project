@@ -1,0 +1,56 @@
+========================================================================
+PROJECT DESCRIPTION: SARCASM INTELLIGENCE (NLP)
+========================================================================
+
+1. OVERVIEW
+-----------
+Sarcasm Intelligence is a refined Natural Language Processing (NLP) 
+application designed to distinguish between genuine news headlines 
+and sarcastic/satirical ones. It bridges the gap between raw data 
+processing and real-world application through a modern web interface.
+
+2. THE CORE IDEA: HOW IT LEARNS
+-------------------------------
+This project is NOT a simple search engine that matches text against a 
+database. Instead, it uses MACHINE LEARNING to develop its own intuition.
+
+*   THE LEARNING PHASE: 
+    The AI was fed 60 examples of "Sarcastic" vs. "Genuine" headlines. 
+    It studied the patterns—exaggerated words, ironic structures, and 
+    punctuation—to understand what "sarcasm" looks like mathematically.
+    
+*   THE "BRAIN" (MODEL): 
+    Once trained, the AI saved its knowledge into a "Model" file. This is 
+    essentially a trained brain that understands the difference between 
+    a sarcastic tone and a serious one.
+
+3. HOW IT WORKS (THE LIVE PIPELINE)
+-----------------------------------
+When you type ANY text into the dashboard, it goes through a 3-step
+real-time examination:
+
+1.  TEXT CLEANING & TOKENIZATION: 
+    The AI strips away unwanted characters and breaks the sentence into 
+    individual words.
+
+2.  VECTORIZATION (The Dictionary): 
+    Using a "Vectorizer," it translates your human words into numbers (vectors).
+    AI cannot "read" words, it only understands relationships between numbers.
+
+3.  INFERENCE (The Verdict): 
+    The trained Brain looks at these numbers and calculates the PROBABILITY 
+    of sarcasm. It asks: "Based on everything I learned during training, 
+    is this new sentence likely to be a joke?"
+
+4. CORE TECHNOLOGIES
+--------------------
+*   Language: Python 3.13
+*   ML Library: Scikit-learn (Logistic Regression & TF-IDF)
+*   Web Framework: Flask (Backend API)
+*   Frontend: Custom UI with Glassmorphism & Modern Typography
+
+5. SUMMARY
+----------
+Because of this "Brain" approach, you can give the AI text it has NEVER 
+seen before, and it will still be able to predict the tone with high 
+accuracy. It is a living AI tool rather than a static database.

@@ -1,0 +1,49 @@
+========================================================================
+STEP-BY-STEP GUIDE TO RUN THE SARCASM DETECTOR
+========================================================================
+
+PRE-REQUISITES:
+---------------
+- Python 3.13 installed on your system.
+- The virtual environment folder (.venv) should be present.
+
+STEP 1: PREPARE THE DATA (OPTIONAL)
+-----------------------------------
+Ensure your training data exists in:
+`src/data/raw/sarcasm_data.csv`
+
+STEP 2: TRAIN THE AI (THE BRAIN)
+--------------------------------
+Before you can analyze text, the AI needs to be trained. Run the main 
+pipeline to generate the model files:
+
+Command: 
+.venv\Scripts\python.exe src\main.py
+
+(This will create model files in src/models/ and performance charts 
+in the root directory.)
+
+STEP 3: START THE WEB SERVER
+----------------------------
+Launch the Flask application to host the dashboard:
+
+Command:
+.venv\Scripts\python.exe app.py
+
+(Keep this terminal window open while using the app.)
+
+STEP 4: OPEN THE DASHBOARD
+--------------------------
+Open your web browser and go to the following address:
+
+URL: http://localhost:5000
+
+STEP 5: ANALYZE TEXT
+--------------------
+Type any news headline or sentence into the text area and click 
+"Analyze Headline". The system will tell you if it's Sarcastic 
+or Genuine!
+
+------------------------------------------------------------------------
+TIP: To stop the server at any time, press CTRL + C in the terminal.
+------------------------------------------------------------------------
